@@ -1,0 +1,4 @@
+date,product_id,category,your_price,units_sold,cost_per_unit
+2024-10-01,P1001,Electronics,199.99,10,120.00
+2024-10-02,P1001,Electronics,199.99,12,120.00
+2024-10-01,P2002,Books,29.99,50,15.00

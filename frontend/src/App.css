@@ -1,0 +1,197 @@
+/* In front/src/App.css */
+
+/* Main App Layout */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.navbar {
+  background-color: #ffffff;
+  padding: 0 2rem;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #2563eb; /* Blue */
+  text-decoration: none;
+}
+
+.navbar-nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-link {
+  padding: 1rem;
+  text-decoration: none;
+  color: #4b5563; /* Gray */
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+}
+
+.nav-link:hover {
+  color: #2563eb;
+  border-bottom-color: #2563eb;
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Card Styling */
+.card {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 0.75rem; /* 12px */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  margin-bottom: 1.5rem;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+/* Form Styling */
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.form-input,
+.form-input-file {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem; /* 6px */
+  font-size: 1rem;
+}
+
+.submit-button {
+  background-color: #2563eb;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submit-button:hover {
+  background-color: #1d4ed8;
+}
+
+.submit-button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Message Boxes */
+.message-box {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 0.375rem;
+}
+.message-box-success {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+.message-box-error {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* Recommender Page Specific */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat-card {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.stat-card-title {
+  font-size: 0.875rem; /* 14px */
+  font-weight: 500;
+  color: #6b7280;
+}
+.stat-card-value {
+  font-size: 1.875rem; /* 30px */
+  font-weight: 700;
+  color: #111827;
+}
+
+.dashboard-row {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+/* On larger screens, make them side-by-side */
+@media (min-width: 1024px) {
+  .dashboard-row {
+    flex-direction: row;
+  }
+}
+
+.recommender-column {
+  flex: 1;
+  min-width: 300px;
+}
+
+.report-column {
+  flex: 2;
+  min-width: 300px;
+}
+
+.training-report-box {
+  background-color: #1f2937; /* Dark gray */
+  color: #d1d5db; /* Light gray text */
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.875rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  height: 500px; /* Fixed height */
+  overflow-y: scroll; /* Make it scrollable */
+  border: 1px solid #374151;
+}
+
+.charts-row {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+@media (min-width: 1024px) {
+  .charts-row {
+    flex-direction: row;
+  }
+  .chart-card {
+    width: 50%;
+  }
+}

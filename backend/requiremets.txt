@@ -1,0 +1,12 @@
+flask
+flask_cors
+flask_pymongo
+python-dotenv
+pandas
+numpy
+torch
+scikit-learn
+statsmodels
+prophet
+openpyxl
+joblib
